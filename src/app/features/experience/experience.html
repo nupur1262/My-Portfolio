@@ -1,0 +1,21 @@
+<section class="experience section-shell" id="experience" aria-labelledby="experience-title">
+  <div class="section-frame">
+    <div class="section-kicker"><span><i></i>03 / Experience</span><span>Selected roles &amp; impact</span></div>
+    <div class="section-heading"><h2 id="experience-title">Work that <em>moves things.</em></h2><p>From enterprise platforms to applied AI, a few chapters in the journey.</p></div>
+    <div class="timeline">
+      @for (role of roles; track role.company + role.role) {
+        <details class="role-card" [open]="role.current">
+          <summary>
+            <span class="role-card__period">{{ role.period }}</span>
+            <span class="role-card__main"><span class="role-card__title">{{ role.role }}</span><span class="role-card__company">{{ role.company }} <i>·</i> {{ role.location }}</span></span>
+            <span class="role-card__toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="role-card__details">
+            <ul>@for (highlight of role.highlights; track highlight) { <li>{{ highlight }}</li> }</ul>
+            <div class="role-card__tags">@for (technology of role.technologies; track technology) { <span>{{ technology }}</span> }</div>
+          </div>
+        </details>
+      }
+    </div>
+  </div>
+</section>

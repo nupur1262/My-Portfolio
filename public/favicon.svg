@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="32" fill="#080b1b" />
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#a7a9ff" stroke-opacity=".7" />
+  <text x="32" y="39" fill="#b997ff" font-family="Georgia,serif" font-size="21" font-style="italic" letter-spacing="-2" text-anchor="middle">NP</text>
+</svg>

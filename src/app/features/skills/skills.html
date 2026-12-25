@@ -1,0 +1,18 @@
+<section class="skills section-shell" id="skills" aria-labelledby="skills-title">
+  <div class="section-frame">
+    <div class="section-kicker"><span><i></i>05 / Technical skills</span><span>Tools I build with</span></div>
+    <div class="section-heading"><h2 id="skills-title">A stack for <em>the whole system.</em></h2><p>From the interface to the service layer, data, delivery and applied AI.</p></div>
+    <div class="skills-grid">
+      @for (group of groups; track group.number) {
+        <article class="skill-card">
+          <div class="skill-card__top"><span>{{ group.number }}</span><span>{{ group.note }}</span></div>
+          <h3>{{ group.name }}</h3>
+          <ul [attr.aria-label]="group.name">
+            @for (skill of group.skills; track skill) { <li>{{ skill }}</li> }
+          </ul>
+        </article>
+      }
+    </div>
+    <a class="skills__next" href="#interests">Explore AI &amp; technology interests <span aria-hidden="true">↘</span></a>
+  </div>
+</section>

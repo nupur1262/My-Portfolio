@@ -1,0 +1,44 @@
+<section class="about-section" id="about" aria-labelledby="about-title">
+  <div class="about-section__frame">
+    <div class="about-section__marker">
+      <span><span class="marker-line" aria-hidden="true"></span>02 / About</span>
+      <span class="about-section__marker-note">A little context</span>
+    </div>
+
+    <div class="about-layout">
+      <div class="about-copy">
+        <h2 id="about-title">Engineering across <span>the seams.</span></h2>
+        <p class="about-copy__lead">{{ about.introduction }}</p>
+        <p class="about-copy__body">{{ about.perspective }}</p>
+
+        <div class="interest-note">
+          <span class="interest-note__label">Areas I’m exploring</span>
+          <ul aria-label="Technology interests">
+            @for (interest of about.interests; track interest) {
+              <li>{{ interest }}</li>
+            }
+          </ul>
+        </div>
+      </div>
+
+      <div class="about-themes" aria-label="Experience themes">
+        @for (theme of about.themes; track theme.number) {
+          <article class="theme-card">
+            <div class="theme-card__topline">
+              <span class="theme-card__number">{{ theme.number }}</span>
+              <span class="theme-card__rule" aria-hidden="true"></span>
+              <span class="theme-card__spark" aria-hidden="true">✳</span>
+            </div>
+            <h3>{{ theme.title }}</h3>
+            <p>{{ theme.description }}</p>
+            <ul class="theme-card__tags" [attr.aria-label]="theme.title + ' technologies'">
+              @for (technology of theme.technologies; track technology) {
+                <li>{{ technology }}</li>
+              }
+            </ul>
+          </article>
+        }
+      </div>
+    </div>
+  </div>
+</section>

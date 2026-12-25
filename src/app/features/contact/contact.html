@@ -1,0 +1,19 @@
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="contact__frame">
+    <div class="section-kicker"><span><i></i>07 / Contact</span><span>Have a good problem?</span></div>
+    <div class="contact__content">
+      <p class="contact__eyebrow">Let’s make something useful.</p>
+      <h2 id="contact-title">Good work starts with <em>a conversation.</em></h2>
+      <a class="contact__email" [href]="profile.links.email.href">{{ profile.links.email.href.replace('mailto:', '') }} <span aria-hidden="true">↗</span></a>
+      <div class="contact__links">
+        <a [href]="profile.links.linkedin.href" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a [href]="profile.links.github.href" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <footer class="page-footer">
+      <span>© {{ profile.name }}</span>
+      <a [href]="profile.links.email.href">{{ profile.links.email.href.replace('mailto:', '') }}</a>
+      <span class="page-footer__note">Software engineering portfolio</span>
+    </footer>
+  </div>
+</section>

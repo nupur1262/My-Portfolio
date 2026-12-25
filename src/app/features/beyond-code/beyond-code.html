@@ -1,0 +1,16 @@
+<section class="beyond-code" id="beyond-code" aria-labelledby="beyond-code-title">
+  <div class="beyond-code__frame">
+    <p class="beyond-code__label"><span aria-hidden="true"></span>LIFE OUTSIDE THE TERMINAL</p>
+
+    <header class="beyond-code__intro">
+      <h2 id="beyond-code-title">Beyond the <em>Code.</em></h2>
+      <p>A few things that make life interesting beyond the screen.</p>
+    </header>
+
+    <div class="beyond-code__mosaic" role="list" aria-label="A few things I enjoy outside software engineering">
+      @for (hobby of hobbies; track hobby.number) {
+        <app-hobby-tile [hobby]="hobby" [class]="'beyond-code__tile beyond-code__tile--' + hobby.layout" />
+      }
+    </div>
+  </div>
+</section>

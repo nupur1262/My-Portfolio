@@ -1,0 +1,14 @@
+<section class="interests section-shell" id="interests" aria-labelledby="interests-title">
+  <div class="section-frame">
+    <div class="section-kicker"><span><i></i>06 / AI &amp; technology interests</span><span>Questions I keep exploring</span></div>
+    <div class="section-heading"><h2 id="interests-title">Curiosity with <em>a use case.</em></h2><p>Areas where language technology, automation and real engineering problems meet.</p></div>
+    <div class="interest-list">
+      @for (interest of interests; track interest.number) {
+        <details class="interest-row">
+          <summary><span class="interest-row__number">{{ interest.number }}</span><span class="interest-row__title">{{ interest.title }}</span><span class="interest-row__toggle" aria-hidden="true">+</span></summary>
+          <div class="interest-row__body"><p>{{ interest.detail }}</p><div>@for (tag of interest.tags; track tag) { <span>{{ tag }}</span> }</div></div>
+        </details>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    number: '01',
+    name: 'Parallel task execution engine',
+    context: 'BNY Mellon · Platform engineering',
+    summary: 'A dependency-aware execution engine for coordinating work across enterprise services.',
+    impact: '90% lower API latency',
+    details: 'Built with Java ThreadPoolExecutor and DFS-based topological sorting to schedule tasks across 20+ interdependent microservices while respecting execution dependencies.',
+    stack: ['Java 17', 'ThreadPoolExecutor', 'DFS', 'Microservices'],
+  },
+  {
+    number: '02',
+    name: 'Multimodal enterprise search',
+    context: 'BNY Mellon · Applied AI',
+    summary: 'A retrieval augmented generation pipeline that makes long-form multimedia searchable.',
+    impact: '55% less manual research',
+    details: 'Processed 200+ hours of multimedia with GCP Speech-to-Text, generated Gemini embeddings, and indexed the content in Pinecone for semantic retrieval.',
+    stack: ['GCP Speech-to-Text', 'Gemini', 'Pinecone', 'RAG'],
+  },
+  {
+    number: '03',
+    name: 'Agentic finance workflow',
+    context: 'DTCC Hackathon · 3rd place',
+    summary: 'An agent-driven workflow for exploring financial information and portfolio scenarios.',
+    impact: '$2.5M+ simulated portfolio',
+    details: 'Created during the DTCC hackathon using Browser-use and n8n to connect agent actions with a simulated portfolio workflow.',
+    stack: ['Browser-use', 'n8n', 'Agentic workflows', 'Finance'],
+  },
+  {
+    number: '04',
+    name: 'TripPlanner',
+    context: 'GenAI Exchange Hackathon · Winner',
+    summary: 'A collaborative travel planning experience built by a five-person team.',
+    impact: '15% fewer hallucinations',
+    details: 'Built with Angular, Gemini, GCP, Firebase and Firestore. Shared trip state synchronized every five seconds to keep the team in step.',
+    stack: ['Angular', 'Gemini', 'GCP', 'Firebase', 'Firestore'],
+  },
+] as const;

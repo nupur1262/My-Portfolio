@@ -1,0 +1,71 @@
+:root {
+  color-scheme: dark;
+  --color-ink: #24252a;
+  --color-ink-raised: #303137;
+  --color-paper: #f4f0e9;
+  --color-muted: #b8b4b0;
+  --color-soft: #e1ddd7;
+  --color-accent: #ff287f;
+  --color-accent-cyan: #6fc9e8;
+  --color-accent-purple: #c08cff;
+  --color-line: rgb(245 240 233 / 16%);
+  --font-sans: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-family: var(--font-sans);
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  background: var(--color-ink);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 5px;
+}
+
+::selection {
+  color: var(--color-ink);
+  background: var(--color-accent-cyan);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root{--color-ink:#211e2a;--color-ink-raised:#302b3b;--color-paper:#f7f2f0;--color-muted:#c1b8c6;--color-soft:#e6dfe8;--color-accent:#ff6b91;--color-accent-cyan:#79d8eb;--color-accent-purple:#b69bff;--color-line:rgb(231 215 243 / 17%);background:#211e2a}
