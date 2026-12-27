@@ -10,22 +10,33 @@
           <div class="project-flow" aria-hidden="true">
             @switch (project.number) {
               @case ('01') {
-                <svg viewBox="0 0 560 150" role="presentation"><path d="M70 75h84m0 0 55-42m-55 42 55 42m0-84h85m-85 84h85m0-84 65 42m-65 42 65-42m0 0h91"/><rect x="18" y="55" width="52" height="40" rx="10"/><rect x="209" y="13" width="85" height="40" rx="10"/><rect x="209" y="97" width="85" height="40" rx="10"/><rect x="359" y="55" width="95" height="40" rx="10"/><text x="29" y="80">start</text><text x="225" y="38">worker A</text><text x="225" y="122">worker B</text><text x="378" y="80">join</text></svg>
+                <svg viewBox="0 0 560 150" role="presentation"><path d="M112 75h88m100 0h92m-180 0c12-55 68-55 88 0m-88 0c12 55 68 55 88 0"/><circle cx="70" cy="75" r="28"/><rect x="200" y="51" width="100" height="48" rx="14"/><rect x="392" y="51" width="108" height="48" rx="14"/><text x="43" y="80">start</text><text x="220" y="80">quest</text><text x="412" y="80">next role</text></svg>
               }
               @case ('02') {
-                <svg viewBox="0 0 560 150" role="presentation"><path d="M100 75h70m70 0h70m70 0h70"/><rect x="15" y="51" width="85" height="48" rx="10"/><rect x="170" y="51" width="95" height="48" rx="10"/><rect x="310" y="51" width="95" height="48" rx="10"/><rect x="450" y="51" width="95" height="48" rx="10"/><text x="31" y="80">media</text><text x="190" y="80">transcribe</text><text x="336" y="80">embed</text><text x="470" y="80">retrieve</text></svg>
+                <svg viewBox="0 0 560 150" role="presentation"><path d="M70 75h84m0 0 55-42m-55 42 55 42m0-84h85m-85 84h85m0-84 65 42m-65 42 65-42m0 0h91"/><rect x="18" y="55" width="52" height="40" rx="10"/><rect x="209" y="13" width="85" height="40" rx="10"/><rect x="209" y="97" width="85" height="40" rx="10"/><rect x="359" y="55" width="95" height="40" rx="10"/><text x="29" y="80">start</text><text x="225" y="38">worker A</text><text x="225" y="122">worker B</text><text x="378" y="80">join</text></svg>
               }
               @case ('03') {
-                <svg viewBox="0 0 560 150" role="presentation"><path d="M91 75h92m96 0h86m93 0h100M231 60c35-58 71-58 105 0"/><circle cx="48" cy="75" r="26"/><rect x="183" y="50" width="96" height="50" rx="12"/><rect x="365" y="50" width="98" height="50" rx="12"/><circle cx="500" cy="75" r="26"/><text x="30" y="80">ask</text><text x="207" y="80">agent</text><text x="385" y="80">tools</text><text x="484" y="80">done</text></svg>
+                <svg viewBox="0 0 560 150" role="presentation"><path d="M100 75h70m70 0h70m70 0h70"/><rect x="15" y="51" width="85" height="48" rx="10"/><rect x="170" y="51" width="95" height="48" rx="10"/><rect x="310" y="51" width="95" height="48" rx="10"/><rect x="450" y="51" width="95" height="48" rx="10"/><text x="31" y="80">media</text><text x="190" y="80">transcribe</text><text x="336" y="80">embed</text><text x="470" y="80">retrieve</text></svg>
               }
               @case ('04') {
+                <svg viewBox="0 0 560 150" role="presentation"><path d="M91 75h92m96 0h86m93 0h100M231 60c35-58 71-58 105 0"/><circle cx="48" cy="75" r="26"/><rect x="183" y="50" width="96" height="50" rx="12"/><rect x="365" y="50" width="98" height="50" rx="12"/><circle cx="500" cy="75" r="26"/><text x="30" y="80">ask</text><text x="207" y="80">agent</text><text x="385" y="80">tools</text><text x="484" y="80">done</text></svg>
+              }
+              @case ('05') {
                 <svg viewBox="0 0 560 150" role="presentation"><path d="M102 75h100m100 0h100m-200 0c10-54 90-54 100 0m0 0c10 54 90 54 100 0"/><circle cx="57" cy="75" r="27"/><rect x="202" y="51" width="100" height="48" rx="12"/><rect x="402" y="51" width="100" height="48" rx="12"/><text x="36" y="80">plan</text><text x="219" y="80">Firestore</text><text x="424" y="80">team</text></svg>
               }
             }
           </div>
-          <div class="project-card__impact"><span>Outcome</span><strong>{{ project.impact }}</strong></div>
+          @if (project.number !== '01') {
+            <div class="project-card__impact"><span>Outcome</span><strong>{{ project.impact }}</strong></div>
+          }
           <div class="project-card__tags">@for (technology of project.stack; track technology) { <span>{{ technology }}</span> }</div>
           <details class="project-card__details"><summary>Explore the build <span aria-hidden="true">＋</span></summary><p>{{ project.details }}</p></details>
+          @if (project.number === '01') {
+            <div class="project-card__actions">
+              <a href="/projects/switch-quest">Project details <span aria-hidden="true">↗</span></a>
+              <a href="https://switchquest.web.app" target="_blank" rel="noopener noreferrer">Open SwitchQuest <span aria-hidden="true">↗</span></a>
+            </div>
+          }
         </article>
       }
     </div>

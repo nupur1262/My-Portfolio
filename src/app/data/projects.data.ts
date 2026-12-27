@@ -1,6 +1,15 @@
 export const projects = [
   {
     number: '01',
+    name: 'SwitchQuest',
+    context: 'Independent build · Career exploration',
+    summary: 'A quest-inspired experience for keeping a career change moving toward its next level.',
+    details: 'Players can sign in with Google to save quest progress across sessions. First-time players are asked to set a switch goal date; administrators continue to the Players dashboard.',
+    stack: ['Career exploration', 'Quest tracking', 'Google sign-in'],
+    caseStudy: true,
+  },
+  {
+    number: '02',
     name: 'Parallel task execution engine',
     context: 'BNY Mellon · Platform engineering',
     summary: 'A dependency-aware execution engine for coordinating work across enterprise services.',
@@ -9,7 +18,7 @@ export const projects = [
     stack: ['Java 17', 'ThreadPoolExecutor', 'DFS', 'Microservices'],
   },
   {
-    number: '02',
+    number: '03',
     name: 'Multimodal enterprise search',
     context: 'BNY Mellon · Applied AI',
     summary: 'A retrieval augmented generation pipeline that makes long-form multimedia searchable.',
@@ -18,7 +27,7 @@ export const projects = [
     stack: ['GCP Speech-to-Text', 'Gemini', 'Pinecone', 'RAG'],
   },
   {
-    number: '03',
+    number: '04',
     name: 'Agentic finance workflow',
     context: 'DTCC Hackathon · 3rd place',
     summary: 'An agent-driven workflow for exploring financial information and portfolio scenarios.',
@@ -27,7 +36,7 @@ export const projects = [
     stack: ['Browser-use', 'n8n', 'Agentic workflows', 'Finance'],
   },
   {
-    number: '04',
+    number: '05',
     name: 'TripPlanner',
     context: 'GenAI Exchange Hackathon · Winner',
     summary: 'A collaborative travel planning experience built by a five-person team.',

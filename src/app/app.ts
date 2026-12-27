@@ -7,10 +7,17 @@ import { SkillsComponent } from './features/skills/skills';
 import { InterestsComponent } from './features/interests/interests';
 import { HeroComponent } from './features/home/hero/hero';
 import { BeyondCodeComponent } from './features/beyond-code/beyond-code';
+import { SwitchQuestComponent } from './features/projects/switch-quest/switch-quest';
 
 @Component({
-  imports: [HeroComponent, AboutComponent, ExperienceComponent, ProjectsComponent, SkillsComponent, InterestsComponent, BeyondCodeComponent, ContactComponent],
+  imports: [HeroComponent, AboutComponent, ExperienceComponent, ProjectsComponent, SkillsComponent, InterestsComponent, BeyondCodeComponent, ContactComponent, SwitchQuestComponent],
   selector: 'app-root',
-  template: '<app-hero /><app-about /><app-experience /><app-projects /><app-skills /><app-interests /><app-beyond-code /><app-contact />',
+  template: `@if (isSwitchQuestPage) {
+    <app-switch-quest />
+  } @else {
+    <app-hero /><app-about /><app-experience /><app-projects /><app-skills /><app-interests /><app-beyond-code /><app-contact />
+  }`,
 })
-export class App {}
+export class App {
+  protected readonly isSwitchQuestPage = window.location.pathname.replace(/\/$/, '') === '/projects/switch-quest';
+}

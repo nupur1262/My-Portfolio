@@ -1,0 +1,68 @@
+<main class="project-detail" id="main-content">
+  <nav class="project-nav" aria-label="Project navigation">
+    <a class="project-brand" href="/#main-content"><span>NP</span><span>Nupur Pahuja</span></a>
+    <a class="project-back" href="/#projects">← Back to projects</a>
+  </nav>
+
+  <header class="project-intro">
+    <p class="project-breadcrumb"><a href="/#projects">Projects</a><span aria-hidden="true">/</span> SwitchQuest</p>
+    <p class="project-kicker">PERSONAL PROJECT</p>
+    <h1>SwitchQuest</h1>
+    <p class="project-lead">A gamified interview-preparation tracker for software engineers. Work through DSA, low-level design, and high-level design quests, and keep your progress in one place.</p>
+    <dl class="project-meta">
+      <div><dt>TYPE</dt><dd>Personal project</dd></div>
+      <div><dt>ROLE</dt><dd>Creator</dd></div>
+      <div><dt>PLATFORM</dt><dd>Browser app</dd></div>
+    </dl>
+    <div class="project-links">
+      <a class="project-link project-link--primary" href="https://switchquest.web.app" target="_blank" rel="noopener noreferrer">Open the app <span aria-hidden="true">↗</span></a>
+      <a class="project-link" href="https://github.com/nupur1262/switch-quest" target="_blank" rel="noopener noreferrer">Source on GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <section class="project-gallery" aria-labelledby="screenshots-title">
+    <div class="project-gallery__heading"><h2 id="screenshots-title">Screenshots</h2><span>SwitchQuest in use</span></div>
+    <div class="project-gallery__grid">
+      <figure><img src="/images/switchquest/level-select.jpg" width="1600" height="1012" alt="SwitchQuest progress overview and the three available practice levels." loading="lazy" decoding="async" /><figcaption>Level selection and progress overview</figcaption></figure>
+      <figure><img src="/images/switchquest/lld-quests.jpg" width="1600" height="1024" alt="The LLD workshop showing practical design quests with status, repository, and notes fields." loading="lazy" decoding="async" /><figcaption>LLD practical design quests</figcaption></figure>
+      <figure><img src="/images/switchquest/lld-concept-trails.jpg" width="1600" height="1081" alt="An LLD concept trail with theory prompts and space to save notes and progress." loading="lazy" decoding="async" /><figcaption>LLD conceptual trail</figcaption></figure>
+      <figure><img src="/images/switchquest/dsa-quests.jpg" width="1600" height="1071" alt="The DSA quest board showing problems, progress status, GitHub links, and notes." loading="lazy" decoding="async" /><figcaption>DSA question board</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="project-content">
+    <section class="project-section" aria-labelledby="overview-title">
+      <h2 id="overview-title">Overview</h2>
+      <div class="project-section__content">
+        <p>SwitchQuest organizes software engineering interview preparation into quests grouped by level: Beginner, Experienced, and Expert. Players can set a target date, choose an avatar, save quest notes and status, and see completion totals and XP update from their saved work.</p>
+      </div>
+    </section>
+
+    <section class="project-section" aria-labelledby="highlights-title">
+      <h2 id="highlights-title">What you can do</h2>
+      <div class="project-section__content">
+        <ul class="project-highlights">
+          <li><strong>Practice across three tracks.</strong><span>DSA has 150 questions (50 / 60 / 40 across levels). LLD includes 20 design quests (7 / 7 / 6) and 15 conceptual trails with 15 prompts each. HLD includes 20 system-design quests (5 / 8 / 7).</span></li>
+          <li><strong>Keep a record of your work.</strong><span>Save status and notes for each quest. DSA and design quests use a GitHub repository link as submission evidence; LLD theory prompts do not require one.</span></li>
+          <li><strong>Track progress over time.</strong><span>Completion totals and XP are calculated from the active syllabus and your saved quest records. Progress is tied to your Google account across sessions.</span></li>
+          <li><strong>Maintain a shared syllabus.</strong><span>The admin view includes a player roster and tools to edit and publish the syllabus; signed-in players receive the published version.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="project-section" aria-labelledby="implementation-title">
+      <h2 id="implementation-title">Implementation</h2>
+      <div class="project-section__content">
+        <p>The app is a static browser experience built with JavaScript ES modules and native DOM APIs. Firebase Authentication handles Google sign-in; Cloud Firestore stores player profiles, quest records, and the published syllabus. Firestore Security Rules define access, and Firebase Hosting serves the app. There is no separate server API or UI framework.</p>
+        <ul class="project-stack" aria-label="Technology stack">
+          <li>HTML</li><li>CSS</li><li>JavaScript ES modules</li><li>Firebase Authentication</li><li>Cloud Firestore</li><li>Firestore Security Rules</li><li>Firebase Hosting</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <footer class="project-footer">
+    <a href="/#projects">← Back to selected projects</a>
+    <a href="https://switchquest.web.app" target="_blank" rel="noopener noreferrer">Open SwitchQuest ↗</a>
+  </footer>
+</main>
